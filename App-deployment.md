@@ -1,8 +1,8 @@
-## Сборка приложений из исходников
+## App deployment from the source code
 
-Для сборки приложения необходимо выполнить скрипт `run.sh`, который находится в корне каждого проекта. Этот скрипт собирает приложение и запускает его в контейнере docker.
+Run the script "run.sh" to build and deploy the the app in docker. The script is in the root folder.
 
-## Сборка приложения из docker registry
+## Build from docker registry
 
 Для сборки всего решения необходимо скачать файл [docker-compose.yml](https://github.com/intellisoftalpin/docker-constructor/blob/main/sell-token/docker-compose.yml) и запустить следующие команды
 
